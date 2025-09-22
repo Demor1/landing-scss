@@ -1,0 +1,128 @@
+.feedback {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &__desc {
+    margin-bottom: 44px;
+  }
+
+  &__main {
+    display: flex;
+    gap: 30px;
+
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  &__image {
+    position: relative;
+    width: 30%;
+
+    &-square {
+      position: absolute;
+      bottom: 140px;
+      width: auto;
+      height: auto;
+    }
+  }
+
+  &__content {
+    width: 70%;
+
+    &-desc {
+      color: rgba(56, 56, 56, 1);
+      font-family: "Open Sans";
+      line-height: 24px;
+      letter-spacing: 2%;
+      margin-bottom: 38px;
+    }
+
+    &-name {
+      color: rgba(50, 50, 50, 1);
+      font-family: "Open Sans";
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 30px;
+      letter-spacing: 2%;
+    }
+
+    &-about {
+      color: rgba(134, 134, 134, 1);
+      font-family: "Open Sans";
+      font-size: 14px;
+      line-height: 24px;
+      letter-spacing: 2%;
+    }
+  }
+
+  &__rating {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 26px;
+    gap: 6px;
+
+    @include mobile {
+      justify-content: flex-start;
+    }
+
+    &-score {
+      color: rgba(50, 50, 50, 1);
+      font-family: "Open Sans";
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 30px;
+      letter-spacing: 2%;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  &__navigation {
+    display: flex;
+    gap: 14px;
+
+    &-button {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      padding-inline: 10px;
+    }
+  }
+
+  &__team {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    &-person {
+      width: 52px;
+      height: 52px;
+
+      &:not(:first-child) {
+        margin-left: calc(82px / 4 * -1);
+      }
+    }
+
+    &-rate {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 100%;
+      color: rgba(66, 56, 175, 1);
+      background: rgba(169, 163, 233, 1);
+      width: 52px;
+      height: 52px;
+      margin-left: calc(82px / 4 * -1);
+    }
+  }
+}

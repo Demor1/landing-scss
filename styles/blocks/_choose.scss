@@ -1,0 +1,116 @@
+.choose {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 46px;
+
+        &-title {
+            color: #353434;
+            text-align: center;
+            font-family: Oswald;
+            font-size: 40px;
+            line-height: 1.2; 
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        &-desc {
+            max-width: 542px;
+            display: flex;
+            color: #A8A8A8;
+            text-align: center;
+            font-family: "Open Sans";
+            font-size: 14px;
+            line-height: 1.7; 
+            letter-spacing: 0.28px;
+        }
+    }
+
+    &__cards {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+
+        @include tablet {
+            justify-content: start;
+        }
+
+        @include mobile {
+            justify-content: start;
+            gap: 6px;
+        }
+    }
+
+    &__card {
+        width: 350px;
+
+        @include desktop {
+            width: 260px;
+        }
+        
+
+
+        &__active {
+            margin-bottom: 16px;
+        }
+
+
+
+        &-title {
+            color: #323232;
+            font-family: "Open Sans";
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 1.5; 
+            letter-spacing: 0.4px;
+            margin-top: 22px;
+            margin-bottom: 14px;
+        }
+
+        &-desc {
+            color: #8F8F8F;
+            font-family: "Open Sans";
+            font-size: 14px;
+            line-height: 1.6; 
+            letter-spacing: 0.28px;
+        }
+    }
+
+    &__inner {
+        padding: 34px;
+
+        @include desktop {
+            padding: 12px;
+        }
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+        border-radius: 7px;
+        background: #6156DC;
+
+        &__orange {
+            background: #EF6010;
+        }
+
+        &__pink {
+            background: #A73EED;
+        }
+
+    }
+}

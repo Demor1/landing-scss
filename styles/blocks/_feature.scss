@@ -1,0 +1,201 @@
+.feature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  &__header {
+    &-desc {
+      margin-bottom: 44px;
+
+      @include tablet {
+        margin-bottom: 4px;
+      }
+    }
+  }
+
+  &__navigation {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    left: -50px;
+
+    @include desktop {
+      left: 80px;
+      gap: 15px;
+      top: 630px;
+    }
+
+    &__button {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @include desktop {
+      width: 30px;
+      height: 30px;
+    }
+      &-back {
+        background: #ef6010;
+      }
+    }
+  }
+
+  &__cards {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+
+    @include desktop {
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  &__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &-active {
+      margin-bottom: 30px;
+    }
+
+    &__header {
+      display: flex;
+      flex-direction: column;
+      &-avatar {
+        margin-top: 46px;
+      }
+      &-button {
+        flex-shrink: 0;
+        order: -1;
+        position: absolute;
+        top: 40px;
+        left: 200px
+      }
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      &-pos {
+        font-family: "Open Sans";
+        font-size: 20px;
+        letter-spacing: 2%;
+        color: #323232;
+        margin-top: 40px;
+      }
+
+      &-team {
+        font-family: "Open Sans";
+        font-weight: 400;
+        font-size: 14px;
+        letter-spacing: 2%;
+        color: #4238af;
+        margin-bottom: 44px;
+        margin-top: 16px;
+      }
+    }
+
+    &__details {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    &__detail {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+
+      &-link {
+        color: #a8a8a8;
+      }
+
+      &-text {
+        font-family: "Open Sans";
+        font-size: 16px;
+        letter-spacing: 2%;
+
+        &--month {
+          color: #a8a8a8;
+        }
+      }
+    }
+
+    &__footer {
+      display: flex;
+      flex-direction: row;
+      gap: 30px;
+    }
+
+    &__btn {
+      width: 152px;
+      height: 50px;
+      border-radius: 48px;
+      background-color: #38318b54;
+      font-family: "Open Sans";
+      font-size: 16px;
+      line-height: 62px;
+      letter-spacing: 2%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+
+      &-active {
+        background-color: #544cac;
+      }
+    }
+
+    &__heart {
+      width: 50px;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      &-favorite {
+        background: #ff5c00;
+        border-radius: 100%;
+      }
+    }
+  }
+
+  &__button {
+    width: 152px;
+    height: 50px;
+    border-radius: 48px;
+    background-color: #544cac;
+    font-family: "Open Sans";
+    font-size: 16px;
+    line-height: 62px;
+    letter-spacing: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin-top: 76px;
+
+    @include tablet {
+      margin-top: 36px;
+    }
+
+  }
+}
+
+
